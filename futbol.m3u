@@ -7,16 +7,6 @@ https://bein-xtra-bein.amagi.tv/playlist.m3u8
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 #EXTINF:0,TSN: The Ocho
 https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
-#EXTINF:0,FIFA+ (Hispanoam�rica)
-https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
-#EXTINF:0,FIFA+ (Espa�a)
-https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
-#EXTINF:0,FIFA+ (EE. UU.)
-https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:0,FIFA+ (F�tbol Femenino)
-https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
-#EXTINF:0,FIFA+ (Ingl�s - 1080p)
-https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
 #EXTINF:0,Tigo Sports (Paraguay - Opci�n 1)
 http://45.170.130.224:8000/play/a04i/index.m3u8
 #EXTINF:0,Tigo Sports (Paraguay - Opci�n 2)
@@ -31,91 +21,43 @@ http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 http://181.119.84.106:8000/play/a0qw/index.m3u8
 #EXTINF:0,Sky Sports LaLiga
 http://181.119.177.253:8000/play/a0dz/index.m3u8
-#EXTINF:0,Teledeporte (Espa�a - TDT)
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=15601
 #EXTINF:0,Real Madrid TV (Espa�a)
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 #EXTINF:0,ITV Deportes (Italia)
 https://thm-it-roku.otteravision.com/thm/it/it_720p_high.m3u8
-#EXTINF:0,DD Sports (India)
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 #EXTINF:0,TyC Sports (Argentina)
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:0,AYM Sports
 https://aym-as.otteravision.com/aym/as/as.m3u8
-#EXTINF:0,Canela Deportes
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00658-canelamediainc-caneladeportes-rewardedtv/playlist.m3u8
 #EXTINF:0,beIN Sports XTRA en Espa�ol (Opci�n 3)
 https://dbrb49pjoymg4.cloudfront.net/10001/99991785/hls/playlist.m3u8?ads.xumo_channelId=99991785
 #EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN
 https://tecnotv.club/sty6/phpcode/lista2.php?c=a01i&token=tecnotv271126&f=.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 2
 https://tecnotv.club/sty6/phpcode/lista2.php?c=a00m&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 2 HD
-https://tecnotv.club/sty6/phpcode/lista1.php?c=a06l&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 2 Latin
-https://tecnotv.club/sty6/phpcode/lista6.php?c=a01h&sin=1&token=tecnotv271126&f=.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 3
 https://tecnotv.club/sty6/phpcode/lista2.php?c=a037&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 3 HD
-https://tecnotv.club/sty6/phpcode/lista1.php?c=a06e&token=tecnotv271126&f=.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 4
 https://tecnotv.club/sty6/phpcode/lista2.php?c=a025&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 4 HD
-https://tecnotv.club/sty6/phpcode/lista1.php?c=a075&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP0UKw647eZUc-1OQHx5F_2odMLLOcO3cJ7DAHp_HhGA&s=10" group-title="Deportes",ESPN 5
-https://tecnotv.club/sty6/phpcode/listamaster.php?u=aHR0cHM6Ly9iYXJpbmFzbGl2ZTEuYm9sZG1zcy5jb20vRVNQTl81L0VTUE5fNS5pc21sL0VTUE5fNS5tM3U4&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 5 HD
-https://tecnotv.club/sty6/phpcode/lista1.php?c=a069&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOj2dmi2umtB4bdW8GH9prUca_zFp-E0-fSV8bdebQTA&s=10" group-title="Deportes",ESPN 6
-https://tecnotv.club/sty6/phpcode/listamaster.php?u=aHR0cHM6Ly9iYXJpbmFzbGl2ZTEuYm9sZG1zcy5jb20vRVNQTl82L0VTUE5fNi5pc21sL0VTUE5fNi5tM3U4&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 6 HD
-https://tecnotv.club/sty6/phpcode/lista1.php?c=a062&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 7 HD
-https://tecnotv.club/sty6/phpcode/lista1.php?c=a06z&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN CO
+#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN
 https://tecnotv.club/sty6/phpcode/lista2.php?c=a02p&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN HD
-https://tecnotv.club/sty6/phpcode/lista1.php?c=a06g&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN Premium HD
-https://tecnotv.club/sty6/phpcode/lista1.php?c=a06q&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",Fox Sports 2
+#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 7
 https://tecnotv.club/sty6/phpcode/lista2.php?c=a01r&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",Fox Sports 3
+#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN
 https://tecnotv.club/sty6/phpcode/lista2.php?c=a01s&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a0kj.png" group-title="Deportes",FOX SPORTS 3 HD
+#EXTINF:-1 tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a0kj.png" group-title="Deportes",ESPN HD
 https://tecnotv.club/sty6/phpcode/lista3.php?c=a0kj&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a04q.png" group-title="Deportes",Golf Channel HD
-https://tecnotv.club/sty6/phpcode/lista3.php?c=a04q&token=tecnotv271126&f=.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fjLVSMU.png" group-title="Deportes",ITV DEPORTES
 https://tecnotv.club/sty6/phpcode/listamaster.php?u=aHR0cHM6Ly90aG0taXQtcm9rdS5vdHRlcmF2aXNpb24uY29tL3RobS9pdC9pdC5tM3U4&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",LA LIGA
+#EXTINF:-1 tvg-logo="" group-title="Deportes",Sky La Liga
 https://tecnotv.club/sty6/phpcode/lista5.php?c=a00g&token=tecnotv271126&f=.m3u8
 #EXTINF:-1 tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a03j.png" group-title="Deportes",Latin America Sport
 https://tecnotv.club/sty6/phpcode/lista3.php?c=a03j&token=tecnotv271126&f=.m3u8
 #EXTINF:-1 tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a07q.png" group-title="Deportes",sky la liga
 https://tecnotv.club/sty6/phpcode/lista3.php?c=a07q&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a02v.png" group-title="Deportes",Tigo Sports HD
+#EXTINF:-1 tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a02v.png" group-title="Deportes",Fox
 https://tecnotv.club/sty6/phpcode/lista3.php?c=a02v&token=tecnotv271126&f=.m3u8
 #EXTINF:-1 tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a07v.png" group-title="Deportes",tudn
 https://tecnotv.club/sty6/phpcode/lista3.php?c=a07v&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",TUDN MEXICO
-https://tecnotv.club/sty6/phpcode/lista5.php?c=a00a&token=tecnotv271126&f=.m3u8
 #EXTINF:-1 tvg-logo="https://telecentro.com.ar/img/cm/channels/LatinaTV-4k-128.png" group-title="Deportes",TYC SPORTS
 https://tecnotv.club/sty6/phpcode/listamaster.php?u=aHR0cHM6Ly9hbWcyNjI2OC1hbWcyNjI2OGMxNC1mcmVlbGl2ZXNwb3J0cy1lbWVhLTEwMjY3LnBsYXlvdXRzLm5vdy5hbWFnaS50di90cy11cy1lMi1uMi9wbGF5bGlzdC9hbWcyNjI2OC1zcG9ydHNzdHVkaW8tdHljc3BvcnRzLWZyZWVsaXZlc3BvcnRzZW1lYS9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",WIN SPORT
-https://tecnotv.club/sty6/phpcode/lista1.php?c=a027&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",WIN SPORT HD
-https://tecnotv.club/sty6/phpcode/lista6.php?c=a05o&sin=1&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",Win Sports + HD
-https://tecnotv.club/sty6/phpcode/lista2.php?c=a03d&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a07o.png" group-title="Deportes",Claro Sports 1 HD
-https://tecnotv.club/sty6/phpcode/lista3.php?c=a07o&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",Claro Sports 1 SD
-https://tecnotv.club/sty6/phpcode/lista5.php?c=a06h&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a07p.png" group-title="Deportes",Claro Sports 2 HD
-https://tecnotv.club/sty6/phpcode/lista3.php?c=a07p&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",Claro Sports 2 SD
-https://tecnotv.club/sty6/phpcode/lista5.php?c=a045&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a07i.png" group-title="Deportes",Claro Sports 3 HD
-https://tecnotv.club/sty6/phpcode/lista3.php?c=a07i&token=tecnotv271126&f=.m3u8
