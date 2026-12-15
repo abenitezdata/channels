@@ -13,14 +13,30 @@ http://45.170.130.224:8000/play/a04i/index.m3u8
 http://45.170.130.224:8000/play/a04j/index.m3u8
 #EXTINF:0,ESPN 2 HD (EE. UU.)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
-#EXTINF:0,Fox Sports 1 (EE. UU.)
+#EXTINF:0,Fox 1 (EE. UU.)
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-#EXTINF:0,ESPN HD (EE. UU.)
+#EXTINF:0,Fox 2 (EE. UU.)
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-#EXTINF:0,ESPN Premium
-http://181.119.84.106:8000/play/a0qw/index.m3u8
+#EXTINF:-1 tvg-id="custom.bein.sports.1" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_1.png" group-title="Sports",beIN Sports 1
+http://27.124.71.27/beIN_Sports_1/index.m3u8
+#EXTINF:-1 tvg-id="beINSports2.intl" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_2.png" group-title="Sports",beIN Sports 2
+http://27.124.71.27/beIN_Sports_2/index.m3u8
+#EXTINF:-1 tvg-id="beINSports3.qa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_3.png" group-title="Sports",beIN Sports 3
+http://27.124.71.27/beIN_Sports_3/index.m3u8
+#EXTINF:-1 tvg-id="BeINSPORTS4" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_4.png" group-title="Sports",beIN Sports 4
+http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78381.ts
+#EXTINF:-1 tvg-id="BeINSPORTS5" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_5.png" group-title="Sports",beIN Sports 5
+http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78382.ts
+#EXTINF:-1 tvg-id="beINSports6.qa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_6.png" group-title="Sports",beIN Sports 6
+http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78383.ts
+#EXTINF:-1 tvg-id="BeINSPORTS7" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_7.png" group-title="Sports",beIN Sports 7
+https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652316.ts
+#EXTINF:-1 tvg-id="BeiNSportsExtra" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_xtra.png" group-title="Sports",beIN Sports XTRA
+https://d9ssxzmclhfo4.cloudfront.net/bein_sports720p.m3u8
 #EXTINF:0,Sky Sports LaLiga
 http://181.119.177.253:8000/play/a0dz/index.m3u8
+#EXTINF:-1 tvg-id="LaLiga" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/liga.png" group-title="Sports",LaLiga
+http://45.228.234.30:16000/play/a03h/index.m3u8
 #EXTINF:0,Real Madrid TV (Espa�a)
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 #EXTINF:0,ITV Deportes (Italia)
@@ -31,33 +47,27 @@ https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-
 https://aym-as.otteravision.com/aym/as/as.m3u8
 #EXTINF:0,beIN Sports XTRA en Espa�ol (Opci�n 3)
 https://dbrb49pjoymg4.cloudfront.net/10001/99991785/hls/playlist.m3u8?ads.xumo_channelId=99991785
-#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN
-https://tecnotv.club/sty6/phpcode/lista2.php?c=a01i&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 2
-https://tecnotv.club/sty6/phpcode/lista2.php?c=a00m&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 3
-https://tecnotv.club/sty6/phpcode/lista2.php?c=a037&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 4
-https://tecnotv.club/sty6/phpcode/lista2.php?c=a025&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN
-https://tecnotv.club/sty6/phpcode/lista2.php?c=a02p&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN 7
-https://tecnotv.club/sty6/phpcode/lista2.php?c=a01r&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",ESPN
-https://tecnotv.club/sty6/phpcode/lista2.php?c=a01s&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a0kj.png" group-title="Deportes",ESPN HD
-https://tecnotv.club/sty6/phpcode/lista3.php?c=a0kj&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/fjLVSMU.png" group-title="Deportes",ITV DEPORTES
-https://tecnotv.club/sty6/phpcode/listamaster.php?u=aHR0cHM6Ly90aG0taXQtcm9rdS5vdHRlcmF2aXNpb24uY29tL3RobS9pdC9pdC5tM3U4&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Deportes",Sky La Liga
-https://tecnotv.club/sty6/phpcode/lista5.php?c=a00g&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a03j.png" group-title="Deportes",Latin America Sport
-https://tecnotv.club/sty6/phpcode/lista3.php?c=a03j&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a07q.png" group-title="Deportes",sky la liga
-https://tecnotv.club/sty6/phpcode/lista3.php?c=a07q&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a02v.png" group-title="Deportes",Fox
-https://tecnotv.club/sty6/phpcode/lista3.php?c=a02v&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="http://181.119.215.61:8000/playlist/tvg-logo/a07v.png" group-title="Deportes",tudn
-https://tecnotv.club/sty6/phpcode/lista3.php?c=a07v&token=tecnotv271126&f=.m3u8
-#EXTINF:-1 tvg-logo="https://telecentro.com.ar/img/cm/channels/LatinaTV-4k-128.png" group-title="Deportes",TYC SPORTS
-https://tecnotv.club/sty6/phpcode/listamaster.php?u=aHR0cHM6Ly9hbWcyNjI2OC1hbWcyNjI2OGMxNC1mcmVlbGl2ZXNwb3J0cy1lbWVhLTEwMjY3LnBsYXlvdXRzLm5vdy5hbWFnaS50di90cy11cy1lMi1uMi9wbGF5bGlzdC9hbWcyNjI2OC1zcG9ydHNzdHVkaW8tdHljc3BvcnRzLWZyZWVsaXZlc3BvcnRzZW1lYS9wbGF5bGlzdC5tM3U4&token=tecnotv271126&f=.m3u8
+#EXTINF:-1 tvg-id="ESPNARG.sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_arg.png" group-title="Sports",ESPN
+http://45.170.130.224:8000/play/a04l/index.m3u8
+#EXTINF:-1 tvg-id="ESPNCO.sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_co.png" group-title="Sports",ESPN
+http://181.78.8.199:8000/play/a0b1/index.m3u8
+#EXTINF:-1 tvg-id="ESPNPremium.ar@HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_premium_hd.png" group-title="Sports",ESPN Premium
+http://45.188.229.33:8000/play/a1di/index.m3u8
+#EXTINF:-1 tvg-id="ESPN2.ar" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_2.png" group-title="Sports",ESPN 2
+http://200.10.30.241:8000/play/a01r/index.m3u8
+#EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_2.png" group-title="Sports",ESPN 2
+http://191.97.14.162:8000/play/a016/index.m3u8
+#EXTINF:-1 tvg-id="ESPN.us" tvg-logo="https://i.postimg.cc/y8DMj3Cm/espn3.png" group-title="Sports",ESPN 3
+http://181.78.197.59:8000/play/a081/index.m3u8
+#EXTINF:-1 tvg-id="ESPN4.br@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_4.png" group-title="Sports",ESPN 4
+http://181.119.97.124:8080/play/a004/index.m3u8
+#EXTINF:-1 tvg-id="ESPN5.sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_5.png" group-title="Sports",ESPN 5
+http://181.78.49.113:9999/play/a07f/index.m3u8
+#EXTINF:-1 tvg-id="ESPN6HD.sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_6_hd.png" group-title="Sports",ESPN 6
+http://45.228.234.30:16000/play/a046/index.m3u8
+#EXTINF:-1 tvg-id="ESPN7" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_7.png" group-title="Sports",espn 7
+http://205.235.6.29:8000/play/a0zv/index.m3u8
+#EXTINF:-1 tvg-id="ESPNS2.sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_s2.png" group-title="Sports",Disney+ 1
+http://186.33.40.97:8789/play/20
+#EXTINF:-1 tvg-id="ESPNPREMIUMCHI.intl" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_premium_chi.png" group-title="Sports",Disney+ 2
+http://181.205.130.194:4000/play/a0fk
